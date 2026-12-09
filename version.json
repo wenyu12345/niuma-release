@@ -1,8 +1,8 @@
 {
-"version": "2.13.13",
-"versionCode": 37,
-"url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.13.apk",
+"version": "2.13.14",
+"versionCode": 38,
+"url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.14.apk",
 "size": 402524,
-"sha256": "76c14bfd177b4a8e66ae984f1a2d9e7b124b106e675df371d4388936d33fb01e",
-"notes": "打卡卡片加了「已打卡」按钮；下早班按8小时工时判定（白班16:30、夜班次日04:30）。"
+"sha256": "7ceb360ea479f1425452459b39c1f491d89851a30d92c226c8d6d2a61a90643b",
+"notes": "夜班记 8 小时就按 8 小时算下班：今天夜班 8h → 明早 04:30–05:00 打下班卡（不再挂 08:00）；卡片标清今早/今天/明早，过了的标（已过）。"
 }
