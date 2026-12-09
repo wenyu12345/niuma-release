@@ -1,0 +1,6 @@
+{
+  "version": "2.13.1",
+  "versionCode": 25,
+  "url": "https://github.com/wenyu12345/niuma-release/releases/latest/download/niuma-diary-2.13.1.apk",
+  "notes": "2.13.1：下班卡窗口改为 30 分钟；起床/出门闹钟按当天班别只排该排的那条（白班日 108、夜班日 120）；夜班下班窗口归次日早上（今早由昨日夜班接）；昨日夜班今早下班卡不再被今天记录顶掉；连续夜班/夜转白多窗口并存；去重按窗口起点；休息日不提醒；定位失败时「测一下」认已命中 WiFi。"
+}
