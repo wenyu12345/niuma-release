@@ -1,6 +1,6 @@
 {
-  "version": "2.13.11",
-  "versionCode": 35,
-  "url": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.11/niuma-diary-2.13.11.apk",
-  "notes": "2.13.11：闹钟到点必响（通知渠道删建+闹钟用途铃声+主线程循环响铃+全屏响铃页）；打卡提醒弹窗新增「已打卡·这段时间不再提醒」；自定义闹钟编号固定，删了不再残留。"
+  "version": "2.13.12",
+  "versionCode": 36,
+  "url": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.12/niuma-diary-2.13.12.apk",
+  "notes": "2.13.12：点「已打卡」后本轮打卡检测直接结束——下一次巡检改到窗口结束，窗口内不再唤醒、不再取位置；同一窗口当天不再响。"
 }
