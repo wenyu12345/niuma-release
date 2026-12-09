@@ -1,7 +1,7 @@
 {
 "version": "2.13.13",
 "versionCode": 37,
-"url": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.13/niuma-diary-2.13.13.apk",
+"url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.13.apk",
 "size": 402524,
 "sha256": "76c14bfd177b4a8e66ae984f1a2d9e7b124b106e675df371d4388936d33fb01e",
 "notes": "打卡卡片加了「已打卡」按钮；下早班按8小时工时判定（白班16:30、夜班次日04:30）。"
