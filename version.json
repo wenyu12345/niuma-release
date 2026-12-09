@@ -1,8 +1,1 @@
-{
-"version": "2.13.14",
-"versionCode": 38,
-"url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.14.apk",
-"size": 402524,
-"sha256": "7ceb360ea479f1425452459b39c1f491d89851a30d92c226c8d6d2a61a90643b",
-"notes": "夜班记 8 小时就按 8 小时算下班：今天夜班 8h → 明早 04:30–05:00 打下班卡（不再挂 08:00）；卡片标清今早/今天/明早，过了的标（已过）。"
-}
+{"version": "2.13.15", "versionCode": 39, "url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.15.apk", "size": 402524, "sha256": "6346519621a32f4457c2a3c3d7ea22b21a2e9ee970cd8a1257d1389c631efb20", "notes": "下早班口径固定按 8 小时：夜班记 8h → 明早 04:30 下班；不再看班次里那块 early 旧值。"}
