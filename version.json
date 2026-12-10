@@ -1,1 +1,1 @@
-{"version":"2.13.21","versionCode":45,"apk":"https://github.com/wenyu12345/niuma-release/releases/download/v2.13.21/niuma-diary-2.13.21.apk","note":"打卡提醒单独成页；每个点位可单独开关；已打卡一次标掉所有在窗窗口并立即停铃"}
+{"version": "2.13.22", "versionCode": 46, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.22/niuma-diary-2.13.22.apk", "note": "新增「无障碍保活」：借系统无障碍服务常驻进程，息屏/清后台也照样巡检打卡；另含 2.13.21 的打卡独立页、点位单独开关、已打卡立即停铃"}
