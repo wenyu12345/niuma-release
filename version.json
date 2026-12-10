@@ -1,1 +1,1 @@
-{"version": "2.13.20", "versionCode": 44, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.20/niuma-diary-2.13.20.apk", "note": "修更新装成旧包：下载文件名不再固定、装前校验版本号；当前版本按安装包真实版本显示；多点打卡位"}
+{"version":"2.13.21","versionCode":45,"apk":"https://github.com/wenyu12345/niuma-release/releases/download/v2.13.21/niuma-diary-2.13.21.apk","note":"打卡提醒单独成页；每个点位可单独开关；已打卡一次标掉所有在窗窗口并立即停铃"}
