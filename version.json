@@ -1,1 +1,1 @@
-{"version": "2.13.18", "versionCode": 42, "url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.18.apk", "size": 406620, "sha256": "72d266a0d0389232b4625669df360b74b75960b30ef96443a9718934f95a667e", "notes": "修后台不响和已打卡关不掉：前台守护服务真注册、巡检进程钉住、铃声 token、已打卡按窗口记账。"}
+{"version": "2.13.19", "versionCode": 43, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.19/niuma-diary-2.13.19.apk", "note": "多点打卡位：每个点各自半径/WiFi，门卫室这类点可设强化"}
