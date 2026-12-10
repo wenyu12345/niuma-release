@@ -1,1 +1,1 @@
-{"version": "2.13.17", "versionCode": 41, "url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.17.apk", "size": 402524, "sha256": "2bc819976b4bad510019eac0d9a7937917f97c0efd8b5fd17c1d9f32e0cf7cf0", "notes": "批量添加改成套排班的模式：选时间段、白班/夜班、工时自动带出；下面每一天都能单独改班次和工时，还有合计小时数。"}
+{"version": "2.13.18", "versionCode": 42, "url": "https://wenyu12345.github.io/niuma-release/niuma-diary-2.13.18.apk", "size": 406620, "sha256": "72d266a0d0389232b4625669df360b74b75960b30ef96443a9718934f95a667e", "notes": "修后台不响和已打卡关不掉：前台守护服务真注册、巡检进程钉住、铃声 token、已打卡按窗口记账。"}
