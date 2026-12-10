@@ -1,1 +1,1 @@
-{"version": "2.13.22", "versionCode": 46, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.22/niuma-diary-2.13.22.apk", "note": "新增「无障碍保活」：借系统无障碍服务常驻进程，息屏/清后台也照样巡检打卡；另含 2.13.21 的打卡独立页、点位单独开关、已打卡立即停铃"}
+{"version": "2.13.23", "versionCode": 47, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.23/niuma-diary-2.13.23.apk", "note": "出勤日历按类型着色（请假红/白班橙/夜班黑/年休绿/休息金）；工资明细扣款绿字、正数红字"}
