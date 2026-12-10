@@ -1,1 +1,1 @@
-{"version": "2.13.23", "versionCode": 47, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.23/niuma-diary-2.13.23.apk", "note": "出勤日历按类型着色（请假红/白班橙/夜班黑/年休绿/休息金）；工资明细扣款绿字、正数红字"}
+{"version": "2.13.24", "versionCode": 48, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.24/niuma-diary-2.13.24.apk", "note": "修「保存工时后闪退」：定位型前台服务被拒时不再让系统杀进程，改降级 specialUse；出错不再白屏，诊断页记崩溃与页面报错"}
