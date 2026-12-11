@@ -1,1 +1,1 @@
-{"version": "2.13.30", "versionCode": 54, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.30/niuma-diary-2.13.30.apk", "note": "诊断区重排：状态按「保活/权限/定位/当前」四组逐行显示，哪一项不对标红；报错单独折叠成一行，点开才看堆栈，旧版本崩溃只留一句提示"}
+{"version": "2.13.31", "versionCode": 55, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.31/niuma-diary-2.13.31.apk", "note": "错误记录只留 24 小时，到点自动回收；没错误时整块不显示，有错误折叠成一行并标「几小时前」，可手动清空"}
