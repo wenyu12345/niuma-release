@@ -1,1 +1,1 @@
-{"version": "2.13.32", "versionCode": 56, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.32/niuma-diary-2.13.32.apk", "note": "新增「休息时自动免打扰」：按班次自动开关系统勿扰（班次前后各留 2 小时清醒），真调系统 NotificationManager，需授一次勿扰访问权限；休息日不干预"}
+{"version": "2.13.33", "versionCode": 57, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.33/niuma-diary-2.13.33.apk", "note": "新增节假日加班：法定节假日（全年 13 天，按国务院节假日表自动标，可手动改）当天出勤按基准时薪 3 倍单算，工时不占 167h、不进 1.5 倍加班池"}
