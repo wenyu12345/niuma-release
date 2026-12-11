@@ -1,1 +1,1 @@
-{"version": "2.13.29", "versionCode": 53, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.29/niuma-diary-2.13.29.apk", "note": "诊断里那条崩溃记录会标上版本号：旧版本的崩溃不再挂成「当前在崩」，升级后显示为「来自旧版本 vX，已忽略」。删点位本身没有报错，之前看到的是 2.13.27 遗留的崩溃日志"}
+{"version": "2.13.30", "versionCode": 54, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.30/niuma-diary-2.13.30.apk", "note": "诊断区重排：状态按「保活/权限/定位/当前」四组逐行显示，哪一项不对标红；报错单独折叠成一行，点开才看堆栈，旧版本崩溃只留一句提示"}
