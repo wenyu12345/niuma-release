@@ -1,1 +1,1 @@
-{"version": "2.13.25", "versionCode": 49, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.25/niuma-diary-2.13.25.apk", "note": "修打卡提醒真正可用：广播/前台服务/无障碍三处判定统一到一个入口，后台到点自己响，不用先打开 App；点「已打卡」由原生按窗口表标掉并当场掐铃（不再只在前端做样子），我算不出窗口时也能停铃"}
+{"version": "2.13.26", "versionCode": 50, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.26/niuma-diary-2.13.26.apk", "note": "治「非得点开 App 才响」：不再只信过期缓存坐标，改为主动向 GPS+网络双通道要一口新坐标（最多等 20 秒）；窗口内挂常驻位置流，来一条位置就判一次；坐标太旧不再默默跳过。排班页新增「现场体检」，一眼看出无障碍/守护/后台定位/坐标新鲜度/离点多远断在哪一环"}
