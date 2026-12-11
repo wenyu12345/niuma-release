@@ -1,1 +1,1 @@
-{"version": "2.13.28", "versionCode": 52, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.28/niuma-diary-2.13.28.apk", "note": "修「守护没在跑」背后的真凶：前台服务通知挂不出去时系统会直接崩进程（CannotPostForegroundServiceNotificationException）。现在守护渠道只建一次、重要级调到 LOW、启动前先检查通知开关与渠道状态；通知发不出去就不挂前台，改跑普通服务，不再崩；体检新增「通知 能发/发不出」一项"}
+{"version": "2.13.29", "versionCode": 53, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.29/niuma-diary-2.13.29.apk", "note": "诊断里那条崩溃记录会标上版本号：旧版本的崩溃不再挂成「当前在崩」，升级后显示为「来自旧版本 vX，已忽略」。删点位本身没有报错，之前看到的是 2.13.27 遗留的崩溃日志"}
