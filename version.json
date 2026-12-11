@@ -1,1 +1,1 @@
-{"version": "2.13.33", "versionCode": 57, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.33/niuma-diary-2.13.33.apk", "note": "新增节假日加班：法定节假日（全年 13 天，按国务院节假日表自动标，可手动改）当天出勤按基准时薪 3 倍单算，工时不占 167h、不进 1.5 倍加班池"}
+{"version": "2.13.34", "versionCode": 58, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.34/niuma-diary-2.13.34.apk", "note": "排班工时改成下班那一刻自动写入（白班 20:00、夜班次日 8:00），所有角色都按各自排班补；后台服务定时催，不用停在首页。日历新增本月天数总结：出勤天数（白/夜）、请假、休息"}
