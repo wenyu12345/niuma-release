@@ -1,1 +1,1 @@
-{"version": "2.13.31", "versionCode": 55, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.31/niuma-diary-2.13.31.apk", "note": "错误记录只留 24 小时，到点自动回收；没错误时整块不显示，有错误折叠成一行并标「几小时前」，可手动清空"}
+{"version": "2.13.32", "versionCode": 56, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.32/niuma-diary-2.13.32.apk", "note": "新增「休息时自动免打扰」：按班次自动开关系统勿扰（班次前后各留 2 小时清醒），真调系统 NotificationManager，需授一次勿扰访问权限；休息日不干预"}
