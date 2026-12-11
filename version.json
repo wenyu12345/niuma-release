@@ -1,1 +1,1 @@
-{"version": "2.13.24", "versionCode": 48, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.24/niuma-diary-2.13.24.apk", "note": "修「保存工时后闪退」：定位型前台服务被拒时不再让系统杀进程，改降级 specialUse；出错不再白屏，诊断页记崩溃与页面报错"}
+{"version": "2.13.25", "versionCode": 49, "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.25/niuma-diary-2.13.25.apk", "note": "修打卡提醒真正可用：广播/前台服务/无障碍三处判定统一到一个入口，后台到点自己响，不用先打开 App；点「已打卡」由原生按窗口表标掉并当场掐铃（不再只在前端做样子），我算不出窗口时也能停铃"}
