@@ -1,9 +1,13 @@
 {
-  "version": "2.13.49",
-  "versionCode": 73,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.49/niuma-diary-2.13.49.apk",
-  "note": "班次模板改成内置：白班 / 夜班 / 休息 / 请假 / 年假(8h) / 年假(4h) 六条可一键恢复；新建班次顶部有模板按钮，点一下填好表单还能改；删掉的模板重启后不再自动复活",
+  "version": "2.13.50",
+  "versionCode": 74,
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.50/niuma-diary-2.13.50.apk",
+  "note": "正班一天按 8 小时算：请假只能抵正班，加班时段不抵假；补录加了「上午请假 4h / 下午请假 4h」，空白天默认沿用前一天班次；年假额度也改成只扣到今天，和工时历统计同一口径",
   "history": [
+    {
+      "version": "2.13.50",
+      "note": "正班 8h 上限 + 上午/下午假 + 默认沿用前一天班次 + 年假额度只扣到今天"
+    },
     {
       "version": "2.13.49",
       "note": "内置 6 条班次模板 + 恢复内置 + 新建弹窗快捷模板；删了不复活"
@@ -23,10 +27,6 @@
     {
       "version": "2.13.45",
       "note": "请假天数按 8h 折 1 天（4h=0.5天）；年假天数同口径"
-    },
-    {
-      "version": "2.13.44",
-      "note": "内置年假(8h)/(4h)班次；4h 年假自动补 4h 请假；白/夜不再把纯年假算出勤"
     }
   ]
 }
