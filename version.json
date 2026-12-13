@@ -1,9 +1,13 @@
 {
-  "version": "2.13.55",
-  "versionCode": 79,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.55/niuma-diary-2.13.55.apk",
-  "note": "关机/没电/错过 0 点重启后，起床闹钟按排班快照自己挂回来，不再等打开 App；开机时若今天还没结算会自动补催一次",
+  "version": "2.13.56",
+  "versionCode": 80,
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.56/niuma-diary-2.13.56.apk",
+  "note": "无障碍保活真正用上了：页面没在跑、当天又没结算时，后台自己拉起一个不可见页面补写一轮再销毁，跑没跑在排班页能看到",
   "history": [
+    {
+      "version": "2.13.56",
+      "note": "无障碍心跳里后台补算（隐藏 WebView 跑一轮即销毁）+ 诊断行显示结果"
+    },
     {
       "version": "2.13.55",
       "note": "重启后按排班快照恢复起床闹钟；开机补催结算；boot 分段兜异常"
@@ -23,10 +27,6 @@
     {
       "version": "2.13.51",
       "note": "年假结转只到次年 12-31，过期作废不滚雪球；先扣结转"
-    },
-    {
-      "version": "2.13.50",
-      "note": "正班 8h 上限 + 上午/下午假 + 默认沿用前一天班次 + 年假额度只扣到今天"
     }
   ]
 }
