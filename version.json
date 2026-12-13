@@ -1,9 +1,13 @@
 {
-  "version": "2.13.50",
-  "versionCode": 74,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.50/niuma-diary-2.13.50.apk",
-  "note": "正班一天按 8 小时算：请假只能抵正班，加班时段不抵假；补录加了「上午请假 4h / 下午请假 4h」，空白天默认沿用前一天班次；年假额度也改成只扣到今天，和工时历统计同一口径",
+  "version": "2.13.51",
+  "versionCode": 75,
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.51/niuma-diary-2.13.51.apk",
+  "note": "年假结转只能用到次年 12-31：去年结转进来的先扣、用完为止，到期自动作废；元旦自动把去年自己那份额度没休完的带过来，结转部分不再往下带，不滚雪球",
   "history": [
+    {
+      "version": "2.13.51",
+      "note": "年假结转只到次年 12-31，过期作废不滚雪球；先扣结转"
+    },
     {
       "version": "2.13.50",
       "note": "正班 8h 上限 + 上午/下午假 + 默认沿用前一天班次 + 年假额度只扣到今天"
@@ -23,10 +27,6 @@
     {
       "version": "2.13.46",
       "note": "写入时刻改为每天 0:00 结算昨天（含夜班，不等下班）；0 点静默闹钟"
-    },
-    {
-      "version": "2.13.45",
-      "note": "请假天数按 8h 折 1 天（4h=0.5天）；年假天数同口径"
     }
   ]
 }
