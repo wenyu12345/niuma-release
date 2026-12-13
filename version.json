@@ -1,9 +1,13 @@
 {
-  "version": "2.13.54",
-  "versionCode": 78,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.54/niuma-diary-2.13.54.apk",
-  "note": "起床闹钟能加多组了：上限 8 组，加组时输入框自动填下一个没占用的时刻，重复时间会提示并换掉，右上角显示已加几组",
+  "version": "2.13.55",
+  "versionCode": 79,
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.55/niuma-diary-2.13.55.apk",
+  "note": "关机/没电/错过 0 点重启后，起床闹钟按排班快照自己挂回来，不再等打开 App；开机时若今天还没结算会自动补催一次",
   "history": [
+    {
+      "version": "2.13.55",
+      "note": "重启后按排班快照恢复起床闹钟；开机补催结算；boot 分段兜异常"
+    },
     {
       "version": "2.13.54",
       "note": "起床闹钟多组：上限 8 组、预填空闲时刻、重复提示、显示已加数"
@@ -23,10 +27,6 @@
     {
       "version": "2.13.50",
       "note": "正班 8h 上限 + 上午/下午假 + 默认沿用前一天班次 + 年假额度只扣到今天"
-    },
-    {
-      "version": "2.13.49",
-      "note": "内置 6 条班次模板 + 恢复内置 + 新建弹窗快捷模板；删了不复活"
     }
   ]
 }
