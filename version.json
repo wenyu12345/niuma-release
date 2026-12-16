@@ -1,9 +1,13 @@
 {
-  "version": "2.13.57",
+  "version": "2.13.58",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.57/niuma-diary-2.13.57.apk",
-  "note": "排班模块：每天一张卡，顶部带「写入考勤」「删除」；同一天重复的排班后写的覆盖，3 天前的自动清掉（考勤不动）",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.58/niuma-diary-2.13.58.apk",
+  "note": "工资算法按 11 月工资单对齐：加班单价由「基本工资÷174×1.5」自动推导（不再写死 20.94）、新增其他奖金、新增个税核对（用累计数反算）",
   "history": [
+    {
+      "version": "2.13.58",
+      "note": "加班单价改推导（基数÷174×1.5）+ 其他奖金进应发 + 个税核对入口（累计应税/已预扣/单子对比）+ 税基改「应发−扣款」口径"
+    },
     {
       "version": "2.13.57",
       "note": "排班单日卡（写入考勤/删除）+ 按日期查重后写覆盖 + 只留今天起 3 天、过期自动清"
