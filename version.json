@@ -1,9 +1,13 @@
 {
-  "version": "2.13.56",
+  "version": "2.13.57",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.56/niuma-diary-2.13.56.apk",
-  "note": "无障碍保活真正用上了：页面没在跑、当天又没结算时，后台自己拉起一个不可见页面补写一轮再销毁，跑没跑在排班页能看到",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.57/niuma-diary-2.13.57.apk",
+  "note": "排班模块：每天一张卡，顶部带「写入考勤」「删除」；同一天重复的排班后写的覆盖，3 天前的自动清掉（考勤不动）",
   "history": [
+    {
+      "version": "2.13.57",
+      "note": "排班单日卡（写入考勤/删除）+ 按日期查重后写覆盖 + 只留今天起 3 天、过期自动清"
+    },
     {
       "version": "2.13.56",
       "note": "无障碍心跳里后台补算（隐藏 WebView 跑一轮即销毁）+ 诊断行显示结果"
@@ -23,10 +27,6 @@
     {
       "version": "2.13.52",
       "note": "起床闹钟按排班算：出勤优先 > 排班 > 不响；白/夜自动换算；提前 2 小时硬限制"
-    },
-    {
-      "version": "2.13.51",
-      "note": "年假结转只到次年 12-31，过期作废不滚雪球；先扣结转"
     }
   ]
 }
