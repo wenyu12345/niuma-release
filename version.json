@@ -1,9 +1,13 @@
 {
-  "version": "2.13.63",
+  "version": "2.13.64",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.63/niuma-diary-2.13.63.apk",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.64/niuma-diary-2.13.64.apk",
   "note": "月度统计全部改用首页口径：出勤天数(=工时>0或年假>0的天，白/夜分项)、总工时、加班、预计工资都与工时历首页一致",
   "history": [
+    {
+      "version": "2.13.64",
+      "note": "MCP 工具层可外挂：工具放 GitHub（mcp/mcp-tools.js），验签通过就加载，以后加工具不用重装 APK；离线/验签失败自动用内置 16 个"
+    },
     {
       "version": "2.13.63",
       "note": "MCP 新增 estimate_pay：说一句「干200小时12个夜班」就估算工资，只算不写，口径与首页同源"
