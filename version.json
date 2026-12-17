@@ -1,9 +1,13 @@
 {
-  "version": "2.13.61",
+  "version": "2.13.62",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.61/niuma-diary-2.13.61.apk",
-  "note": "小爱同学 MCP：本机 127.0.0.1:8899/mcp，能读考勤/工资，也能改（打卡、请假、年假、排班、工资参数），最大权限不二次确认",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.62/niuma-diary-2.13.62.apk",
+  "note": "月度统计全部改用首页口径：出勤天数(=工时>0或年假>0的天，白/夜分项)、总工时、加班、预计工资都与工时历首页一致",
   "history": [
+    {
+      "version": "2.13.62",
+      "note": "修月度统计口径：出勤天/白夜/总工时/加班/预计工资全部复用首页 calDayStats/totalHours/monthOt/payOf，小爱说的数不再和 App 首页差一天"
+    },
     {
       "version": "2.13.61",
       "note": "MCP 服务：小爱同学可直连读写考勤与工资（15 个工具：读今天/某天/整月/工资/排班/设置/闹钟，写考勤/请假/打卡/排班/删排班/写考勤/工资参数）"
