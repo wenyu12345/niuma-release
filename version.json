@@ -1,9 +1,13 @@
 {
-  "version": "2.13.64",
+  "version": "2.13.65",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.64/niuma-diary-2.13.64.apk",
-  "note": "月度统计全部改用首页口径：出勤天数(=工时>0或年假>0的天，白/夜分项)、总工时、加班、预计工资都与工时历首页一致",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.65/niuma-diary-2.13.65.apk",
+  "note": "给小爱看的说明书重写：每条工具描述都写清「用户说什么话该调它」，MCP 的 instructions 改由页面按当前工具清单现拼（外置加工具它自动跟上），工具清单缓存按版本号失效，热更加的工具有效了",
   "history": [
+    {
+      "version": "2.13.65",
+      "note": "MCP 说明书重写：16 个工具描述全带「何时调用」触发语；instructions 改为页面动态生成（不再漏 estimate_pay、read_week 这类后加的工具）；工具清单缓存按 APK+外置版本失效"
+    },
     {
       "version": "2.13.64",
       "note": "MCP 工具层可外挂：工具放 GitHub（mcp/mcp-tools.js），验签通过就加载，以后加工具不用重装 APK；离线/验签失败自动用内置 16 个"
