@@ -1,9 +1,13 @@
 {
-  "version": "2.13.66",
+  "version": "2.13.67",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.66/niuma-diary-2.13.66.apk",
-  "note": "MCP 工具按域分家：排班（sched_）不再顺手改考勤，考勤（rec_）可单独删；17 个工具统一命名 rec_/sched_/pay_",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.67/niuma-diary-2.13.67.apk",
+  "note": "日历格加边框：白班白框、夜班黑框（暗色主题换蓝）、下早班在班次框外套一圈红、请假红虚线、年假绿、休息金，「下早班」贴格子最底；今天那格不套班次框",
   "history": [
+    {
+      "version": "2.13.67",
+      "note": "日历格加边框：白班白框、夜班黑框（暗色主题换蓝）、下早班在班次框外套一圈红、请假红虚线、年假绿、休息金，「下早班」贴格子最底；今天那格不套班次框"
+    },
     {
       "version": "2.13.66",
       "note": "MCP 工具按域分家：排班（sched_）不再顺手改考勤，考勤（rec_）可单独删；17 个工具统一命名 rec_/sched_/pay_"
