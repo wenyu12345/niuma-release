@@ -1,4 +1,4 @@
-//@mcp-tools v1
+//@mcp-tools v2
 //@minApp 2.13.64
 //@note 牛马日记 · 外置 MCP 工具层。加工具改这个文件就行，不用重装 APK。
 //@note 改完必须重新签名：cd latest && python3 sign_mcp.py  （不签的改动 App 一律拒载）
@@ -17,7 +17,7 @@
   function md(ds){ return ds.slice(5).replace('-', '/'); }
 
   H.reg('read_week', '看本周',
-    '这一周（周一到周日）每天干了多少、合计多少小时、几个夜班。问「这周干了多少」用它',
+    '用户问「这周干了多少」「这周上了几天班」「这周几个夜班」时用。返回周一到周日每天的班次和工时，今天以后的天标成未到，合计只算到今天。',
     {}, [], function(){
       var today = new Date();
       var dow = (today.getDay() + 6) % 7;                 // 周一 = 0
