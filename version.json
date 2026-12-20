@@ -1,9 +1,13 @@
 {
-  "version": "2.13.67",
+  "version": "2.13.68",
   "versionCode": 80,
-  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.67/niuma-diary-2.13.67.apk",
-  "note": "日历格加边框：白班白框、夜班黑框（暗色主题换蓝）、下早班在班次框外套一圈红、请假红虚线、年假绿、休息金，「下早班」贴格子最底；今天那格不套班次框",
+  "apk": "https://github.com/wenyu12345/niuma-release/releases/download/v2.13.68/niuma-diary-2.13.68.apk",
+  "note": "打卡点加精度门槛（默认 5 米、下限 5、可手输任意值，定位比它糊就不算到点）+ WiFi 由二态改三态（当判据/只辅助/关），每个点各管各的",
   "history": [
+    {
+      "version": "2.13.68",
+      "note": "打卡点加精度门槛（默认 5 米、下限 5、可手输任意值，定位比它糊就不算到点）+ WiFi 由二态改三态（当判据/只辅助/关），每个点各管各的"
+    },
     {
       "version": "2.13.67",
       "note": "日历格加边框：白班白框、夜班黑框（暗色主题换蓝）、下早班在班次框外套一圈红、请假红虚线、年假绿、休息金，「下早班」贴格子最底；今天那格不套班次框"
